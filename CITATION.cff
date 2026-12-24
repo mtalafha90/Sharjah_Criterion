@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite it as below."
+message: "If you use the Sharjah criterion, please cite the paper given under preferred-citation. To cite the code and data themselves, cite this software record (Zenodo DOI)."
 type: software
 title: "Sharjah Criterion: A Two-Stage Empirical Lunar Crescent Visibility Model"
 version: 1.1.0
@@ -20,7 +20,7 @@ abstract: >
   selects operational thresholds, and validates externally against the
   Alrefay et al. (2018) published tables. The analysis scripts reproduce
   every table and figure of the accompanying paper, 'Sharjah criterion for
-  lunar crescent visibility' (submitted to Astronomy and Computing).
+  lunar crescent visibility' (Astronomy and Computing, 59, 101239, 2027).
 keywords:
   - lunar crescent
   - crescent visibility
@@ -35,3 +35,20 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.20755359
     description: "Concept DOI: all versions; it resolves to the latest one"
+preferred-citation:
+  type: article
+  title: "Sharjah criterion for lunar crescent visibility"
+  authors:
+    - family-names: Talafha
+      given-names: Mohammed H.
+    - family-names: Al-Wardat
+      given-names: Mashhoor A.
+    - family-names: Al-Naimiy
+      given-names: Hamid M. K.
+  journal: "Astronomy and Computing"
+  volume: 59
+  start: 101239
+  year: 2027
+  issn: "2213-1337"
+  doi: 10.1016/j.ascom.2026.101239
+  url: "https://www.sciencedirect.com/science/article/pii/S2213133726001812"
